@@ -1,10 +1,15 @@
-Version: 2
+version: 2
 
 sources:
   - name: raw
-    database: ข้อมูล Northwind ที่โหลดจาก csv
+    description: ข้อมูล Northwind ที่โหลดจาก csv
     schema: raw
     tables:
+      - name: customer
+        description: ลูกค้า (30 แถว ในจำนวนนี้มีแถวซ้ำกัน 1 แถว ลูกค้าจริงมี 29 ราย)
       - name: suppliers
         description: ผู้จำหน่ายสินค้า
-        
+      - name: employees
+        description: พนักงาน
+      - name: shippers
+        description: บริษัทขนส่ง
