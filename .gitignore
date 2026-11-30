@@ -1,0 +1,9 @@
+.venv/
+.venvv/
+*.duckdb
+*.duckdb.wal
+logs/
+target/
+dbt_packages/
+.DS_Store
+.gitignore.user.yml
