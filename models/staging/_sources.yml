@@ -19,3 +19,7 @@ sources:
         description: คำสั่งซื้อ
       - name: order_details
         description: รายละเอียดคำสั่งซื้อ
+      - name: legacy_orders
+        description: คำสั่งซื้อเก่า (Legacy)
+      - name: legacy_order_details
+        description: รายละเอียดคำสั่งซื้อเก่า (Legacy)
