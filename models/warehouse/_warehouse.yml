@@ -1,0 +1,42 @@
+version: 2
+
+models:
+  - name: dim_customer
+    columns:
+      - name: customer_key
+        tests: [unique, not_null]
+      - name: customer_id
+        tests: [unique, not_null]
+
+  - name: dim_employee
+    columns:
+      - name: employee_key
+        tests: [unique, not_null]
+      - name: employee_id
+        tests: [unique, not_null]
+
+  - name: dim_product
+    columns:
+      - name: product_key
+        tests: [unique, not_null]
+      - name: product_id
+        tests: [unique, not_null]
+
+  - name: dim_shipper
+    columns:
+      - name: shipper_key
+        tests: [unique, not_null]
+
+  - name: dim_date
+    columns:
+      - name: date_key
+        tests: [unique, not_null]
+
+  - name: fact_sales
+    columns:
+      - name: source_system
+        tests: [not_null]
+      - name: order_id
+        tests: [not_null]
+      - name: product_key
+        tests: [not_null]
