@@ -17,3 +17,5 @@ sources:
         description: สินค้า
       - name: orders
         description: คำสั่งซื้อ
+      - name: order_details
+        description: รายละเอียดคำสั่งซื้อ
